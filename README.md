@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-silchar-resume-template?ref=github)
 
-![NIT Silchar Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25960-eec2-7638-812f-5858b112c0a7/1796801328413.webp)
+![NIT Silchar Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25960-eec2-7638-812f-5858b112c0a7/1796801328413.webp)
 
 [Download the sample PDF](nit-silchar-resume-template.pdf)
 
